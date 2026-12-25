@@ -1,0 +1,8 @@
+{
+  "name": "Chimera",
+  "description": "Standalone Android OLED console for Chimera with multi-turn Gemini AI, custom OpenAI-compatible endpoints, live execution steps, interactive checklist, and optional Chimera server sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

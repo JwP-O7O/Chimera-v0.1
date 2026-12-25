@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chimera</string>
+    <string name="console_subtitle">Autonomous Console</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_steps">Steps</string>
+    <string name="nav_checklist">Checklist</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_placeholder">Ask Chimera or type / for commands…</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_stop_cd">Stop generation</string>
+    <string name="chat_attach_cd">Attach image for Gemini vision</string>
+    <string name="chat_remove_attach_cd">Remove attached image</string>
+    <string name="chat_save_artifact_cd">Save message to Vault Artifacts</string>
+    <string name="chat_reset_cd">Reset conversation</string>
+    <string name="chat_sync_cd">Sync with Chimera server</string>
+    <string name="chat_empty_title">Chimera Autonomous Console</string>
+    <string name="chat_empty_subtitle">Zero-filler technical execution with Gemini vision, slash commands, SHA-256 evidence vault, and optional Chimera server sync.</string>
+    <string name="chat_suggestion_1">/plan Build an Android security audit checklist</string>
+    <string name="chat_suggestion_2">Explain ELF binary hardening flags (RELRO, PIE, NX)</string>
+    <string name="chat_suggestion_3">Design a resilient retry and circuit-breaker loop in Kotlin</string>
+    <string name="chat_streaming_label">Executing turn…</string>
+    <string name="chat_role_user">YOU</string>
+    <string name="chat_role_agent">CHIMERA</string>
+    <string name="chat_copy_cd">Copy message</string>
+    <string name="chat_copied_toast">Copied to clipboard</string>
+
+    <!-- Live Steps Screen -->
+    <string name="steps_title">Live Execution Steps</string>
+    <string name="steps_subtitle">Real-time G0–G4 pipeline trace &amp; Chimera SSE tool events</string>
+    <string name="steps_clear">Clear</string>
+    <string name="steps_pull_remote">Pull SSE</string>
+    <string name="steps_filter_all">All</string>
+    <string name="steps_filter_running">Running</string>
+    <string name="steps_filter_done">Done</string>
+    <string name="steps_filter_error">Errors</string>
+    <string name="steps_empty_title">No execution steps yet</string>
+    <string name="steps_empty_subtitle">Send a prompt in Chat or connect to a running Chimera server to watch live G0–G4 gates and tool traces stream here.</string>
+    <string name="steps_sse_connected">SSE Stream Connected</string>
+    <string name="steps_sse_disconnected">Local Trace Mode</string>
+
+    <!-- Checklist Screen -->
+    <string name="checklist_title">Mission Checklist</string>
+    <string name="checklist_subtitle">Ordered progress tracker — tap play to run any step in Chat</string>
+    <string name="checklist_add_placeholder">Add a step to the checklist…</string>
+    <string name="checklist_add_cd">Add checklist item</string>
+    <string name="checklist_generate_ai">AI Plan</string>
+    <string name="checklist_clear_done">Clear Done</string>
+    <string name="checklist_empty_title">Checklist is clear</string>
+    <string name="checklist_empty_subtitle">Add steps manually, run /plan in Chat, or tap AI Plan to synthesize one with Gemini.</string>
+    <string name="checklist_delete_cd">Delete step</string>
+    <string name="checklist_cycle_cd">Cycle step status</string>
+    <string name="checklist_run_in_chat_cd">Run step in Chat</string>
+    <string name="checklist_ai_dialog_title">Generate Plan with Gemini</string>
+    <string name="checklist_ai_dialog_hint">Describe your engineering goal…</string>
+    <string name="checklist_ai_dialog_confirm">Generate</string>
+    <string name="checklist_ai_dialog_cancel">Cancel</string>
+
+    <!-- Vault Screen -->
+    <string name="vault_title">Evidence Vault</string>
+    <string name="vault_subtitle">SHA-256 evidence bundles, Markdown artifacts &amp; taint-safe memory</string>
+    <string name="vault_tab_evidence">Evidence</string>
+    <string name="vault_tab_artifacts">Artifacts</string>
+    <string name="vault_tab_memory">Memory</string>
+    <string name="vault_search_placeholder">Filter vault records…</string>
+    <string name="vault_add_artifact">New Artifact</string>
+    <string name="vault_add_memory">Add Fact</string>
+    <string name="vault_empty_evidence_title">No sealed evidence yet</string>
+    <string name="vault_empty_evidence_subtitle">Every Chimera turn, vision analysis, and artifact automatically seals a SHA-256 evidence bundle here.</string>
+    <string name="vault_empty_artifacts_title">No saved artifacts</string>
+    <string name="vault_empty_artifacts_subtitle">Save any agent response from Chat, use /artifact, or tap New Artifact to author a verified Markdown note.</string>
+    <string name="vault_empty_memory_title">Memory store is empty</string>
+    <string name="vault_empty_memory_subtitle">Store key-value facts via Add Fact or /remember key = value. Untrusted payloads are automatically quarantined.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Engine &amp; Sync</string>
+    <string name="settings_subtitle">Providers, custom endpoints, Chimera sync &amp; OLED theme</string>
+    <string name="settings_section_engine">Execution Engine</string>
+    <string name="settings_engine_gemini">Built-in Gemini</string>
+    <string name="settings_engine_gemini_desc">Firebase AI Logic (gemini-4-hydrogen + flash-lite failover)</string>
+    <string name="settings_engine_custom">Custom API Endpoint</string>
+    <string name="settings_engine_custom_desc">Any OpenAI-compatible /v1/chat/completions server</string>
+    <string name="settings_engine_chimera">Chimera Server</string>
+    <string name="settings_engine_chimera_desc">Route turns directly to a running chimera serve node</string>
+
+    <string name="settings_section_mode">Turn Execution Mode</string>
+    <string name="settings_mode_solo">Solo Fast</string>
+    <string name="settings_mode_solo_desc">Low-latency streaming with G0–G3 trace</string>
+    <string name="settings_mode_agent">Structured Agent</string>
+    <string name="settings_mode_agent_desc">Streaming reply + automatic live checklist extraction</string>
+
+    <string name="settings_section_custom">Custom OpenAI-Compatible Endpoint</string>
+    <string name="settings_custom_base_url">Base URL</string>
+    <string name="settings_custom_model">Model ID</string>
+    <string name="settings_custom_api_key">API Key (stored locally)</string>
+    <string name="settings_save">Save</string>
+
+    <string name="settings_section_sync">Chimera Server Sync (Optional)</string>
+    <string name="settings_sync_url">Chimera Server URL</string>
+    <string name="settings_sync_token">Auth Token (optional)</string>
+    <string name="settings_sync_test">Test Health</string>
+    <string name="settings_sync_pull">Pull Now</string>
+    <string name="settings_sync_sse_toggle">Live SSE Event Stream</string>
+    <string name="settings_sync_sse_desc">Stream remote tool_call and steps_updated events live</string>
+
+    <string name="settings_section_appearance">Appearance &amp; Persona</string>
+    <string name="settings_theme_oled">OLED Black</string>
+    <string name="settings_theme_charcoal">Charcoal</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_instructions_label">Custom System Instructions</string>
+    <string name="settings_instructions_hint">Optional extra directives injected into Layer 1 ingress…</string>
+</resources>
